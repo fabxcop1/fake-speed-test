@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topnav">
+    <span class="lang">English (US)</span>
+    <a href="#">Privacy</a>
+</div>
+
+<div class="container">
+    <svg class="logo-mark" viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 130 A80 80 0 0 1 180 130" stroke="#e02020" stroke-width="16" fill="none"/>
+        <path d="M45 130 A55 55 0 0 1 155 130" stroke="#e02020" stroke-width="10" fill="none" opacity="0.6"/>
+        <line x1="100" y1="130" x2="130" y2="70" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="100" cy="130" r="8" fill="#1a1a1a"/>
+    </svg>
+
+    <div class="logo-text">FAST</div>
+
+    <div class="subtitle">Your Internet speed is</div>
+
+    <div class="speed-row" id="speedRow">
+        <span class="speed-number" id="speedNumber">0</span>
+        <span class="speed-unit">Mbps</span>
+
+        <div class="refresh-btn" id="refreshBtn" title="Run test again">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M21 12a9 9 0 1 1-2.6-6.36"/>
+                <path d="M21 4v6h-6"/>
+            </svg>
+        </div>
+    </div>
+
+    <button class="info-btn" id="infoBtn">Show more info</button>
+
+    <div class="social-row">
+        <a href="#" title="Help">?</a>
+        <a href="#" title="Facebook">f</a>
+        <a href="#" title="Twitter">t</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
